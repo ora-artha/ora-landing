@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.ora-app.io/</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://www.ora-app.io/privacy</loc>
@@ -15,5 +15,9 @@
   <url>
     <loc>https://www.ora-app.io/terms</loc>
     <lastmod>2026-11-05</lastmod>
+  </url>
+  <url>
+    <loc>https://www.ora-app.io/guide</loc>
+    <lastmod>2026-12-26</lastmod>
   </url>
 </urlset>
