@@ -55,6 +55,13 @@ def answer(text, lang):
     return e(text).replace("{home}", link(*HOME[lang])).replace("{email}", link(EMAIL, f"mailto:{EMAIL}"))
 
 
+def post_link(entry, lang):
+    if not entry.get("post"):
+        return ""
+    text = {"ru": "Пост об этом в Telegram", "en": "Telegram post on this (in Russian)"}[lang]
+    return f'<p><a href="{entry["post"]}" target="_blank" rel="noopener">{text}</a></p>'
+
+
 def guide_body(entry, lang):
     _, short, steps, tip, tier = entry[lang]
     labels = {"ru": ("Коротко:", "Как это сделать:", "Как лучше:", "Тариф:"),
@@ -63,7 +70,7 @@ def guide_body(entry, lang):
     return (f'<div data-l="{lang}"><p><strong>{labels[0]}</strong> {e(short)}</p>'
             f'<p><strong>{labels[1]}</strong></p><ol>{items}</ol>'
             f'<p><strong>{labels[2]}</strong> {e(tip)}</p>'
-            f'<p><strong>{labels[3]}</strong> {e(tier)}</p></div>')
+            f'<p><strong>{labels[3]}</strong> {e(tier)}</p>{post_link(entry, lang)}</div>')
 
 
 def details(anchor, ru_q, en_q, body):
