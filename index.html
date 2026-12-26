@@ -1337,6 +1337,15 @@
       font-size: 13px; color: var(--text-secondary); transition: all var(--transition);
     }
     .footer__social-link:hover { border-color: var(--border-active); color: var(--gold-300); }
+    /* Подвал: слева логотип, соцсети и копирайт, справа ссылки в два столбца. */
+    .footer__inner { display: grid; grid-template-columns: 1fr auto; column-gap: 48px; align-items: start; }
+    .footer__logo, .footer__social, .footer__copy { grid-column: 1; }
+    .footer__copy { margin-top: 0; }
+    .footer__links { grid-column: 2; grid-row: 1 / span 3; justify-self: end; display: grid; grid-template-columns: max-content max-content; grid-template-rows: repeat(3, auto); grid-auto-flow: column; align-content: start; gap: 12px 48px; }
+    @media (max-width: 960px) {
+      .footer__inner { grid-template-columns: 1fr; }
+      .footer__links { grid-column: 1; grid-row: auto; justify-self: stretch; grid-template-columns: 1fr 1fr; column-gap: 20px; margin-top: 8px; }
+    }
   </style>
 </head>
 <body>
