@@ -290,3 +290,12 @@ select created_at, email, page, ct from waitlist where unsubscribed_at is null o
 ```
 
 Проверка после выкладки: открыть `/a?lang=ru&s=test-a`, `/b?lang=en&s=test-b`, `/c?lang=en` с телефона (не с `?me=1`), нажать App Store на RU, записаться тестовым email на EN; в `landing_events` и `waitlist` появились строки; тестовые удалить.
+
+
+## Страница /guide (руководство и FAQ)
+
+- Тексты — `tools/guide_content.py` (RU + EN). Источник правды — документ «ORA: руководство по функциям».
+- Сборка: `python3 tools/build_guide.py` → `guide.html`; руками `guide.html` не править.
+- `id` записи — постоянный якорь (`/guide#id`), на него ссылаются посты: не переименовывать.
+- Визиты: `public.landing_events`, `event=visit`, `page=guide`. Визиты главной — `page is null`.
+- При изменении текстов обновить `lastmod` в `sitemap.xml`.
