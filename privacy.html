@@ -120,7 +120,7 @@
   <div class="hero">
     <div class="hero__label">Конфиденциальность</div>
     <h1>Политика конфиденциальности</h1>
-    <p class="hero__meta">Версия 1.1 · Дата вступления в силу: 2 сентября 2026 г. · Дополнено 15 декабря 2026 г. (п. 4.4)</p>
+    <p class="hero__meta">Версия 1.1 · Дата вступления в силу: 2 сентября 2026 г. · Дополнено 29 декабря 2026 г. (разделы 3 и 6)</p>
   </div>
 
   <div class="content">
@@ -145,6 +145,7 @@
         <tr><td>Гипотеза ORA</td><td>Рабочая гипотеза об архетипическом профиле</td><td>Автоматически (анализ диалогов)</td></tr>
         <tr><td>Подписка</td><td>Тип доступа, даты начала/окончания</td><td>Администратор вручную</td></tr>
         <tr><td>Push-уведомления <em>(добавлено 2026-07-08)</em></td><td>Push-токен устройства (Expo, не привязан к личности напрямую), платформа (iOS/Android), настройки уведомлений, время последнего захода в приложение</td><td>Автоматически (при выдаче разрешения на уведомления)</td></tr>
+        <tr><td>Часовой пояс <em>(добавлено 2026-12-29)</em></td><td>Название часового пояса устройства (например, Europe/Madrid) — чтобы напоминания и тихие часы работали по вашему местному времени, а ORA знала текущую дату. Точное местоположение не собирается</td><td>Автоматически (при входе и возврате в приложение)</td></tr>
         <tr><td>Покупки/подписка <em>(добавлено 2026-09-02)</em></td><td>Статус и история покупки подписки Light через App Store (обрабатывается Apple и RevenueCat), идентификатор пользователя, привязанный к покупке</td><td>Автоматически (при оформлении/продлении подписки Light через App Store)</td></tr>
       </tbody>
     </table>
@@ -187,7 +188,7 @@
     <table>
       <thead><tr><th>Получатель</th><th>Страна</th><th>Что передаётся</th></tr></thead>
       <tbody>
-        <tr><td><strong>Anthropic, Inc.</strong> (Claude API)</td><td>США</td><td>Тексты сообщений для генерации ответа</td></tr>
+        <tr><td><strong>Anthropic, Inc.</strong> (Claude API)</td><td>США</td><td>Тексты сообщений и название часового пояса для генерации ответа</td></tr>
         <tr><td><strong>Supabase, Inc.</strong> (БД и Auth)</td><td>США / EU</td><td>Все данные пользователя (зашифрованные сообщения, профиль, цели)</td></tr>
         <tr><td><strong>Voyage AI</strong> (эмбеддинги)</td><td>США</td><td>Тексты сообщений для создания векторных представлений</td></tr>
         <tr><td><strong>Google LLC</strong> (OAuth, Drive)</td><td>США / EU</td><td>Email при входе; файлы профиля из Drive</td></tr>
@@ -243,7 +244,7 @@
     <!-- English Version -->
     <div id="en" class="hero__label" style="scroll-margin-top:80px;display:inline-block;font-size:12px;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;color:#EAC885;background:rgba(200,153,78,0.10);border:1px solid rgba(200,153,78,0.25);border-radius:999px;padding:4px 12px;margin-bottom:16px;">English Version</div>
     <h1 style="font-size:clamp(24px,3vw,36px);font-weight:300;letter-spacing:-0.02em;margin-bottom:12px;">Privacy Policy</h1>
-    <p style="font-size:14px;color:var(--text-muted);margin-bottom:48px;">Version 1.1 · Effective date: September 2, 2026 · Updated December 15, 2026 (section 4.4)</p>
+    <p style="font-size:14px;color:var(--text-muted);margin-bottom:48px;">Version 1.1 · Effective date: September 2, 2026 · Updated December 29, 2026 (sections 3 and 6)</p>
 
     <h2>1. Who We Are</h2>
     <p>The data controller is:<br>
@@ -265,6 +266,7 @@
         <tr><td>ORA hypothesis</td><td>Working hypothesis on archetypal profile</td><td>Automatic (dialogue analysis)</td></tr>
         <tr><td>Subscription</td><td>Access type, start/expiry dates</td><td>Admin (manual)</td></tr>
         <tr><td>Push notifications <em>(added 2026-07-08)</em></td><td>Device push token (Expo, not directly tied to identity), platform (iOS/Android), notification preferences, last app foreground timestamp</td><td>Automatic (upon granting notification permission)</td></tr>
+        <tr><td>Time zone <em>(added 2026-12-29)</em></td><td>Name of the device time zone (e.g. Europe/Madrid) — so that reminders and quiet hours follow your local time and ORA knows the current date. Precise location is not collected</td><td>Automatic (upon sign-in and return to the app)</td></tr>
         <tr><td>Purchases / subscription <em>(added 2026-09-02)</em></td><td>Light subscription purchase status and history via the App Store (processed by Apple and RevenueCat), user identifier linked to the purchase</td><td>Automatic (upon purchasing/renewing a Light subscription via the App Store)</td></tr>
       </tbody>
     </table>
@@ -306,7 +308,7 @@
     <table>
       <thead><tr><th>Recipient</th><th>Country</th><th>Data transferred</th></tr></thead>
       <tbody>
-        <tr><td><strong>Anthropic, Inc.</strong> (Claude API)</td><td>USA</td><td>Message text for AI response</td></tr>
+        <tr><td><strong>Anthropic, Inc.</strong> (Claude API)</td><td>USA</td><td>Message text and time zone name for AI response</td></tr>
         <tr><td><strong>Supabase, Inc.</strong> (DB &amp; Auth)</td><td>USA / EU</td><td>All user data (encrypted messages, profile, goals)</td></tr>
         <tr><td><strong>Voyage AI</strong> (embeddings)</td><td>USA</td><td>Message text for vector embeddings</td></tr>
         <tr><td><strong>Google LLC</strong> (OAuth, Drive)</td><td>USA / EU</td><td>Email at sign-in; profile documents from Drive</td></tr>
