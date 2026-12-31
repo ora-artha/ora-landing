@@ -1342,6 +1342,13 @@
     .footer__logo, .footer__social, .footer__copy { grid-column: 1; }
     .footer__copy { margin-top: 0; }
     .footer__links { grid-column: 2; grid-row: 1 / span 3; justify-self: end; display: grid; grid-template-columns: max-content max-content; grid-template-rows: repeat(3, auto); grid-auto-flow: column; align-content: start; gap: 12px 48px; }
+    /* Подвал шире остального контента, соцсети всегда в одну строку; длинные подписи ссылок переносятся. */
+    .footer .container { max-width: 1280px; }
+    @media (min-width: 961px) {
+      .footer__inner { grid-template-columns: max-content minmax(0, 1fr); column-gap: 32px; }
+      .footer__social { flex-wrap: nowrap; white-space: nowrap; }
+      .footer__links { grid-template-columns: fit-content(280px) fit-content(240px); column-gap: 32px; }
+    }
     @media (max-width: 960px) {
       .footer__inner { grid-template-columns: 1fr; }
       .footer__links { grid-column: 1; grid-row: auto; justify-self: stretch; grid-template-columns: 1fr 1fr; column-gap: 20px; margin-top: 8px; }
